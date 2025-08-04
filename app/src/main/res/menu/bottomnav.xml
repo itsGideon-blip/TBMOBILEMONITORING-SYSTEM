@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/homeButton"
+        android:title="Home"
+        android:icon="@drawable/baseline_home_24"/>
+    <item
+        android:id="@+id/inquiriesButton"
+        android:title="Inquiries"
+        android:icon="@drawable/baseline_question_mark_24"/>
+    <item
+        android:id="@+id/viewReportButton"
+        android:title="View Report"
+        android:icon="@drawable/baseline_local_library_24"/>
+    <item
+        android:id="@+id/callCentreButton"
+        android:title="Call Center"
+        android:icon="@drawable/baseline_call_24"/>
+    <item
+        android:id="@+id/updatesButton"
+        android:title="Updates"
+        android:icon="@drawable/baseline_update_24"/>
+
+</menu>

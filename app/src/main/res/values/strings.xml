@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">TBMonitoring System</string>
+    <!-- Strings used for fragments for navigation -->
+    <string name="first_fragment_label">First Fragment</string>
+    <string name="second_fragment_label">Second Fragment</string>
+    <string name="next">Next</string>
+    <string name="previous">Previous</string>
+    <string name="visits_text">Number of Visits: %d</string>
+    <string name="diagnosis_text">Last Diagnosis: %s</string>
+    <string name="treatment_text">Treatment Plan: %s</string>
+    <string name="medication_text">Medications: %s</string>
+
+
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+</resources>

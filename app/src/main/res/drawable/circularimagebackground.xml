@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Background color of the circle -->
+    <solid android:color="@android:color/white"/>
+
+    <!-- Make the shape circular by specifying radius -->
+    <corners android:radius="40dp"/> <!-- Adjust the radius to fit the size of your ImageView -->
+
+    <!-- Border around the image (optional) -->
+    <stroke android:color="#6200EE" android:width="2dp"/> <!-- Border color and width -->
+</shape>

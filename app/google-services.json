@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "452062522955",
+    "firebase_url": "https://tbmobilemonitoringsystem-default-rtdb.firebaseio.com",
+    "project_id": "tbmobilemonitoringsystem",
+    "storage_bucket": "tbmobilemonitoringsystem.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:452062522955:android:1a4e38099b32a33dfea7ce",
+        "android_client_info": {
+          "package_name": "com.example.tbmonitoringsystem"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCwTzejSP0OQJ8MVK7fmEecrdq9e46YsYA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

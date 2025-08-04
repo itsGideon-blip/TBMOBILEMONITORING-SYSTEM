@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="@drawable/call">
+
+    <!-- Title -->
+    <TextView
+        android:id="@+id/title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Emergency Contact Information"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:padding="16dp"
+        android:background="#FFDDC1"
+        android:textColor="#000000" />
+
+    <!-- Hotline Section -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="8dp"
+        android:gravity="center_vertical">
+
+        <!-- Emergency Icon -->
+        <ImageView
+            android:id="@+id/emergency_icon"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:src="@drawable/siren"
+        android:contentDescription="Emergency Icon"
+        android:layout_marginEnd="8dp" />
+
+        <!-- Hotline Label -->
+        <TextView
+            android:id="@+id/hotline_label"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Hotline:"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#000000" />
+    </LinearLayout>
+
+    <!-- Hotline Numbers -->
+    <TextView
+        android:id="@+id/hotline_numbers"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="0900 620 800\n1199\n(254) 0800 723 253\n(254) 710 633 855"
+        android:textSize="18sp"
+        android:padding="12dp"
+        android:background="#E8EAF6"
+        android:textColor="#212121" />
+
+    <!-- Ambulance Hotline Section -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="8dp"
+        android:gravity="center_vertical">
+
+        <!-- Ambulance Icon -->
+        <ImageView
+            android:id="@+id/ambulance_icon"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:src="@drawable/ambulance"
+        android:contentDescription="Ambulance Icon"
+        android:layout_marginEnd="8dp" />
+
+        <!-- Ambulance Label -->
+        <TextView
+            android:id="@+id/ambulance_label"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Ambulance Hotline:"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#000000" />
+    </LinearLayout>
+
+    <!-- Ambulance Numbers -->
+    <TextView
+        android:id="@+id/ambulance_numbers"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="020 272 6300\n272 6450\n620 374 3858"
+        android:textSize="18sp"
+        android:padding="12dp"
+        android:background="#E3F2FD"
+        android:textColor="#212121" />
+</LinearLayout>
